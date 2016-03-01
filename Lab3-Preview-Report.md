@@ -25,8 +25,9 @@
   
 
 * **Related parts of our lab**  
-  因為我們也要從電腦 make 出我們要用的
+  因為在嵌入式系統上，與我們電腦的差異還是在不同的平台，因此需要用到跨平台的 make 彙整原本的封包之後，才可以進行 make ，因此我們需要學習使用 cmake 。  
   
 * **Questions about the topic or our lab**  
   ext3 image , desk image , rootfs image ... 是什麼東西? image 又是什麼東西? 是圖片嗎?  
+  make 跟 cmake 的差異在哪? 對確切為何需要使用 cmake 的流程與原因不是很清楚。 
    
