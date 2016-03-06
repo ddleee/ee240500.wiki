@@ -15,5 +15,5 @@
   也因此， NFS 必須要有 RPC 存在時才能成功的提供服務，因此我們稱 NFS 為 RPC server 的一種。其他也有很多這樣的伺服器都是向 RPC 註冊來提供服務，如 NIS ( Network Information Service )，也是 RPC server 的一種。  
   
 * **Related parts of our lab**  
-  
+  透過 NFS 架設檔案伺服器，對在使用嵌入式裝置上有很大的幫助。如我們可以把嵌入式裝置的 root file system 設在 host 端架設的 NFS 上，如此一來就可以減少我們對嵌入式裝置很有限的記憶體使用。
 * **Questions about the topic or our lab**  
