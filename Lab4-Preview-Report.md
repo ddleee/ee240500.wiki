@@ -19,5 +19,5 @@
   我們這次的實驗就是要做 NFS 當嵌入式裝置的 rootfs 的實作！  
 
 * **Questions about the topic or our lab**  
-  不了解第一步的操作內容是什麼為了達到什麼樣目的，還有 chown , chgrp 的功用也不了解。  
+  不了解第一步的操作內容是什麼為了達到什麼樣目的，還有 chown , chgrp 的步驟也不太了解意義所在。  
   
