@@ -12,9 +12,10 @@
   Accelerometer 的運作原理有很多種，例如有利用 piezoelectric effect ，藉由其微小的晶體結構，在受力產生加速度時，晶體會被擠壓而造成電壓訊號輸出；也有利用測量 capacitance 的改變，藉著放置兩塊薄板，其中間就會有一定的電容值，在受力產生加速度時，擠壓一邊薄板改變電容值，經過計算和一些電路處理，也可以輸出加速度訊號給裝置。  
 
 * **Related parts of our lab**  
-  
+  在這個實驗我們就將 Accelerometer 跟 Nitrogen6X 用 USB 連接以傳輸資料，將 Accelerometer sensor 得到的資料輸入進 Nitrogen6X ，並用已經安裝好的軟體，整理並展示這些數據(捕捉數據、數據繪圖兩種)。
 
 * **Questions about the topic or our lab**  
+  no
   
   
 ### Introduce the web framework like ruby on rails, django, etc.
@@ -28,9 +29,9 @@
   很多的 Web 框架都實踐一個叫做 MVC 的軟體架構設計模式，將軟體分成三個部分： Model , View , Controller ，透過這個模式(**註**)，我們可以有系統的組織程式碼，並且分離商業邏輯和使用者介面，讓前端與後端開發者可以獨立作業，也讓程式碼有著一致性的結構。有了程式規範，也就更容易維護開發。  
 
 * **Related parts of our lab**  
-  
+  我們這次實驗有利用 Nitrogen6X 和 Ubuntu 架設一個 httpd 網站，並即時將 sensor 所接收的資訊建立在上面，我想這個網頁應該就有用到 Web Framework 架設。 
 * **Questions about the topic or our lab**  
-    
+  我們在這次的實驗中用了一個 sensors-RGraph.html 就可以把數據都顯示在我們架設的 httpd 網站中。那架設一個網頁的內容，也是利用類似電腦語言如 C 或者是 C++ 來編寫的嗎？是用什麼語言來寫的？
    
 ***
 註： MVC 運作模式  
