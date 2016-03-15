@@ -33,7 +33,7 @@
 * **Questions about the topic or our lab**  
   我們在這次的實驗中用了一個 sensors-RGraph.html 就可以把數據都顯示在我們用 lighttpd 架設的網站中。那架設一個網頁的內容，也是利用類似電腦語言如 C 或者是 C++ 來編寫的嗎？是用什麼語言來寫的？  
   
-  lighttpd 本身就是一個用來架設網頁的程式嗎？還是他是其他的東西？
+  lighttpd 本身就是一個用來架設網頁的程式嗎？還是他是程式以外的其他種規範？
    
 ***
 註： MVC 運作模式  
