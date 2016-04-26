@@ -26,11 +26,18 @@
   
 ### Introduce GPIO and I2C
 * **Introduction**  
-    
+    **GPIO** 即 General Purpose I/O 的縮寫。而實際上 GPIOs 就是可以用程式控制其為輸入或輸出 0 或 1 的 digital pins 。GPIO 依現實考量可作為通用輸入（GPI）或通用輸出（GPO）或通用輸入與輸出（GPIO），如當clk generator, chip select等，也可以接上一些簡單的裝置做測試訊號用途，如 LED 。  
+  其他實際使用例子還有， Realtek ALC260 chips (audio codec) ，其上有 8 個 GPIO pins ， 原始設計上並沒有要使用到它，因此一些 system integrators (Acer Inc. laptops) 就用在 ALC260 上的第一個 GPIO ( GPIO0 )來開啟電腦內給電腦內建 speaker 或是外接耳機 jack 頭的 amplifier。  
   
+  **I2C** 即 Inter-Integrated Circuit 的縮寫，是內部整合電路的稱呼，是一種串列通訊匯流排，由Philips公司在1980年代為了讓主機板、手機及嵌入式系統用以連接低速周邊裝置而發展，主要應用在board-to-board。常見的I2C匯流排依傳輸速率的不同分訂不同的模式：有標準模式（100 Kbit/s）、低速模式（10 Kbit/s），並且時脈頻率可被允許下降至零，即代表可以暫停通訊。  
+  I2C 串列傳輸包括四個部分：起始信號、設備位址發送、數據傳送和停止信號。I2C 中的 device 有分 Mater 和 Slave 兩類。  
+  Master 定義： the device which initiates a transfer, generates clock signals and terminates a transfer  
+  Slave 定義： the device addressed by a master  
+  由 Master 發送起始信號來開起通訊，所有的 slave device 接收到起始信號後會進入接收數據模式。接著 Master 需要發送通訊目標設備的 address 及 R/W 資訊，如此便可以開始進行資料傳輸。  
+
 * **Related parts of our lab**  
-    
+  本次實驗要實際使用 Nitrogen6X 的 GPIO pins ，藉以熟悉 pin 腳編號和使用方法。  
   
 * **Questions about the topic or our lab**  
-  
+  沒有問題
   
