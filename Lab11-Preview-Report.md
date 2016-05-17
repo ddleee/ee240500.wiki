@@ -32,7 +32,7 @@
   (A register represents a specific physical location in memory.)  
 
 * **Related parts of our lab**  
-  
+  在 2.1 和 2.2 中最後要用 AT command 測試 XBEE 的設定結果是否正確。
   
 * **Questions about the topic or our lab**  
   沒有問題
