@@ -1,6 +1,6 @@
 ## Gesture-Controlled Car
 * **Objective**  
-  利用 Nitrogen6X 連接的 webcam 辨認手勢，操控 BB 車做遙控車，BB 上裝有 whisker 用來偵測碰撞次數，模擬駕駛判斷並行進的技術。
+  利用 Nitrogen6X 連接的 webcam 辨認手勢，操控 BB 車做遙控車，BB 上裝有 whisker 用來偵測碰撞次數，用作汽車模擬駕駛。
   
 * **List of software and hardware components**  
   ***Hardware***  
